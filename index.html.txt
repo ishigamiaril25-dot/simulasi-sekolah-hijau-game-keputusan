@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Eco Clicker</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #e8f5e9;
+      padding-top: 50px;
+    }
+    button {
+      font-size: 20px;
+      padding: 15px 30px;
+      background: #2e7d32;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1b5e20;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌱 Eco Clicker</h1>
+  <p>Klik tombol untuk mengumpulkan poin ramah lingkungan</p>
+
+  <h2 id="score">0</h2>
+
+  <button onclick="tambahPoin()">♻️ Daur Ulang</button>
+
+  <script>
+    let poin = 0;
+    function tambahPoin() {
+      poin++;
+      document.getElementById("score").innerText = poin;
+    }
+  </script>
+
+</body>
+</html>
